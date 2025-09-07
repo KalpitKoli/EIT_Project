@@ -1,0 +1,66 @@
+<% layout('layout') -%>
+
+<div class="booking-container">
+    <div class="booking-card">
+        <h2>Book Your Tickets</h2>
+        
+        <form id="bookingForm" class="booking-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <p class="movie-selection-text">
+                Please select a movie from the <a href="#" class="movies-link">movies list</a>.
+            </p>
+            
+            <div class="form-group">
+                <label for="seats">Number of Seats:</label>
+                <input type="number" id="seats" name="seats" min="1" max="10" required>
+            </div>
+            
+            <div class="button-group">
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                <button type="button" class="btn btn-gradient">Enjoy your movie experience with us!</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="movies-section">
+    <h2>Big Banger Bookers</h2>
+    <div class="movies-grid">
+        <div class="movie-card">
+            <div class="movie-poster">
+                <img src="https://via.placeholder.com/300x400/ff6b6b/ffffff?text=BLAST" alt="Blast Movie Poster">
+            </div>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-poster">
+                <img src="https://via.placeholder.com/300x400/4ecdc4/ffffff?text=BIG+NATE" alt="Big Nate Movie Poster">
+            </div>
+            <div class="movie-details">
+                <h3>Laugh Riot</h3>
+                <p><strong>Genre:</strong> Comedy</p>
+                <p><strong>Rating:</strong> PG</p>
+                <p><strong>Release Date:</strong> 2024-02-14</p>
+                <p><strong>Description:</strong> A hilarious comedy that will have you laughing all night long.</p>
+                <p class="series-info">NOW AN ANIMATED SERIES WITH Paramount+ AND nickelodeon.</p>
+                <button class="btn btn-yellow">Book Tickets</button>
+            </div>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-poster">
+                <img src="https://via.placeholder.com/300x400/45b7d1/ffffff?text=SILENT+TEARS" alt="Silent Tears Movie Poster">
+            </div>
+        </div>
+        
+        <div class="movie-card">
+            <div class="movie-poster">
+                <img src="https://via.placeholder.com/300x400/96ceb4/ffffff?text=FUTURE+QUEST" alt="Future Quest Comic Cover">
+            </div>
+        </div>
+    </div>
+</div>
