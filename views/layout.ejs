@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1><%= title %></h1>
+            <nav>
+                <a href="/" class="<%= currentPage === 'home' ? 'active' : '' %>">Home</a>
+                <a href="/about" class="<%= currentPage === 'about' ? 'active' : '' %>">About Us</a>
+                <a href="/contact" class="<%= currentPage === 'contact' ? 'active' : '' %>">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <%- body %>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Movie Ticket Booking. All Rights Reserved.</p>
+            <p><strong>Contact Us</strong></p>
+            <p>Email: info@movieticketbooking.com</p>
+        </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
